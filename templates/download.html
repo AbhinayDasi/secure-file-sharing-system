@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Download File</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h2>✅ File Secured</h2>
+    <p>Your file is encrypted and ready for download</p>
+
+    <a href="{{ url_for('download_file', filename=filename) }}">
+        Download Decrypted File
+    </a>
+
+    <a href="{{ url_for('upload_file') }}">
+        Upload Another File
+    </a>
+</div>
+
+</body>
+</html>
